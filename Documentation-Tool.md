@@ -1,4 +1,4 @@
-**Documentation Tool: Sphinx**
+# Documentation Tool: Sphinx
 
 # 1. Installation Process:
 
