@@ -40,12 +40,24 @@ Steps:
 1. Set Up a Sphinx Project using the command :
 `sphinx-quickstart
 `
-2.  Edit the index.rst File. below is given the screenshot of the code for my index.rst file:
-
-
+2.  Edit the index.rst File. below is given the  screenshot of the code for my index.rst file:
+    
 ![7](https://github.com/user-attachments/assets/69ed2b2a-2b1f-4f56-809f-52a0bd571b97)
 
-3. Create a Python file sample.py .
+3. Create a Python file sample.py . Below is the code and the screenshot.
+
+    # sample.py
+
+def add_numbers(a, b):
+    """
+    Add two numbers together.
+
+    :param a: First number
+    :param b: Second number
+    :return: Sum of a and b
+    """
+    return a + b
+
 
 ![6](https://github.com/user-attachments/assets/de2759da-cd36-4114-a929-8aa6cbef2baf)
 
