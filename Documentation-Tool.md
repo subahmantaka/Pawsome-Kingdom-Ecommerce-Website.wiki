@@ -1,4 +1,6 @@
 # Documentation Tool: Sphinx
+# What is Sphinx?
+Sphinx is a documentation generating tool used for Python based projects. Sphinx transforms reStructuredText files into HTML or PDF. It is quite flexible and it supports automatic code documentation using docstrings.
 
 # 1. Installation Process:
 
