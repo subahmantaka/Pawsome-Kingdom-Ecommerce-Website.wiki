@@ -19,3 +19,35 @@ A user might face some login issues, password recovery , forgotten password issu
 
 ### v) Website Being Down:
 At times server might be down due to technical issues which the users might find it frustrating. This causes them inconvenience as they cannot order in that time or even confirm their orders or even check their order status. Especially during money transactions, this might arise as a big problem, the user might be in dilemma whether the money transaction was successful or not. Even for the Admin it might be inconvenient as during that time they are going to face sale loss. Hence, the website needs to be reliable site performance is important to meet the user demand and maintain site accessibility(mitigation).
+
+## 2. Overall Description
+This section of the SRS will highlight the main purpose of the "Good Home for Pets" ecommerce website along stating its key features. This website aims to offer a user-friendly site for the pet owners who wishes to own a pet or purchase any pet-related products from this site. The following highlights the user classes and their corresponding characteristics. Different possibilities of users are listed below but **lets emphasize on the fact that the only users of this website will be Customer and Admin.**
+
+## 2.1 User Classes and Characteristics
+
+### Primary user
+### i) Customer:
+**Description:** The primary users of this website are the customers who are the pet owners or pet enthusiasts willing to purchase a pet or any pet-related products. 
+**Characteristics:**
+-This website is primarily or those  who are owns a pet, wants to purchase a pet or simply are interested about pet care.
+-Customers can be from any age group, frequently starting from young adults to senior citizens.
+-This website is designed in such a way so that people who are familiar to online shopping can use it easily. However, who are unfamiliar with online shopping can still use it.
+
+### Secondary User
+### ii) Admin:
+**Description:** Admin refers to the individual who is the owner of the website and in charge of website maintenance, product management and customer support.
+**Characteristics:** 
+-Admin is in control of the entire website. Admin can change any information displayed on the website, updates the product information and also takes care of the maintenance issues.
+-Admin must know how to manage the database.
+-Admin must be familiar with the website administration
+
+### Buyers
+Though we will be having only **Customer** and **Admin** as the only users for this website, other types of people who are indirectly uses the website. They are not primary or secondary user.
+
+### iii) Gift Buyers:
+People who are willing to purchase a pet as a gift for other.
+### iv) Pet Caregivers: 
+People who are responsible for taking care of someone else's pet and are willing to buy pet-related products.
+### v)Rescue Organizations:
+People who are purchasing pet products to take care of the pets in their shelter.
+
