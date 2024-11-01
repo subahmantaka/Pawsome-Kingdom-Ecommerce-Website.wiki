@@ -51,7 +51,7 @@ People who are responsible for taking care of someone else's pet and are willing
 ### v)Rescue Organizations:
 People who are purchasing pet products to take care of the pets in their shelter.
 
-## 2.1 User Needs
+## 2.2 User Needs
 Now lets discuss the needs of the users we are going to primarily focus on-**Customer** and **Admin**
 
 **i)Customer Needs:**
