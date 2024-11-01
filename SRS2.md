@@ -51,3 +51,41 @@ People who are responsible for taking care of someone else's pet and are willing
 ### v)Rescue Organizations:
 People who are purchasing pet products to take care of the pets in their shelter.
 
+## 2.1 User Needs
+Now lets discuss the needs of the users we are going to primarily focus on-**Customer** and **Admin**
+
+**i)Customer Needs:**
+
+-Customers would want to purchase their desired pet or pet-related items using this website
+
+-They would want to search their interested products on this webpage
+
+-Having the access to creating their own accounts in this website will help them to save their personal information while making any future purchases
+
+-Customers would want to add, remove or view items in their cart anytime
+
+-They would also like to check the order status of any orders which they had placed earlier
+
+-Sometimes Customers would like to add their interested products to the wishlist option so that they can order them in the future
+
+-Customers would like an easy and smooth payment process for money transactions so that they can rely on the website
+
+-Customers would like their personal information and payment information to be secure
+
+-If needed, they would also like to complain from the official website regarding any mishaps they encounter or any problem with the service which wasn't up-to the mark
+
+-Those who are unfamiliar to online shopping would like to have an access to a simple "Help" section which would guide them how to use the website smoothly
+
+
+**ii) Admin Needs:**
+
+-Admin should be able to access any registered Customers' profile
+
+-Admin can add, delete, edit any existing information displayed on their webpage regarding any of their products
+
+-Admin can update any order status of the customers manually
+
+-Admin can access any complaints lodged by the customers and respond to them
+
+-Furthermore, Admin should be in full control of the server maintenance
+
