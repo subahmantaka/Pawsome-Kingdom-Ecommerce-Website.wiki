@@ -89,3 +89,40 @@ Now lets discuss the needs of the users we are going to primarily focus on-**Cus
 
 -Furthermore, Admin should be in full control of the server maintenance
 
+## 2.3 Operating Environment
+
+This section will describe the tools, software, frameworks and interfaces we are going to use for designing our system.
+
+**Programming Languages and Framework:**
+
+- We aim to use Python as our programming language for our system and Django as our web framework.
+
+**Database:**
+
+- User’s data will be stored in MySQL database
+
+**Cloud Infrastructure:**
+
+-GitHub will be used to keep our code and the entire project as backup and can be easily accessed as well
+
+
+**Front end Templates:**
+
+-HTML, CSS, JavaScript will be used to design the front end templates to ensure a user-friendly interface.
+
+
+**Back end:**
+
+-Django and Python Framework is used for the back end part of the system.
+
+**Payment Processing:**
+
+-local database will be used to verify the confirmation of successful money transactions without the need of any payment gateway.
+
+**Logging in:**
+
+-Django’s existing framework will handle login issues 
+
+**Admin Panel:**
+
+-Django's existing admin panel will be used modifying it slightly with the help of jazzmin
