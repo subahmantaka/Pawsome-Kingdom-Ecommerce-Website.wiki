@@ -184,7 +184,7 @@ This section will describe the tools, software, frameworks and interfaces we are
 
 **Goal:** **As a** Customer,**I need** to add, delete or view my items in my cart **so that** I can easily confirm my items before making a purchase. 
 
-**Confirmation**
+**Confirmation:**
 
 i) **Success Scenarios:** Customer confirms order after making changes to the cart
 
@@ -216,7 +216,7 @@ ii)**Failure Scenarios:** display message
 
 **Goal:** **As a Customer**, **I need** to add items of my interest to my wishlist **so that** I can easily find  and order them in the future whenever needed.
 
-**Confirmation** 
+**Confirmation:** 
 
 i)**Success Scenarios:** The Customer can add, remove or view their wishlist
 
