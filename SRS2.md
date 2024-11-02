@@ -178,6 +178,41 @@ This section will describe the tools, software, frameworks and interfaces we are
 
 ## 2.4 Constraints
 
+##  3.1 Functional Requirements
+
+**a)User Story (Managing Cart Items)**
+
+**Goal:** **As a** Customer,**I need** to add, delete or view my items in my cart **so that** I can easily confirm my items before making a purchase. 
+
+**Confirmation**
+
+i) **Success Scenarios:** Customer confirms order after making changes to the cart
+
+- The User adds an item to the cart and the total price and quantity is displayed
+
+- The User deletes and item from the cart and the updated total price and quantity is displayed
+
+- The User can view the current added items in their cart before confirming their order
+
+- The User can change the quantity of the product chosen 
+
+- The User confirms the order after making all the changes
+
+- Order is confirmed by the system
+
+ii)**Failure Scenarios:** display message
+
+- "Out of Stock" message is displayed when User tries to add an item to the cart
+
+- "Item not found" message is displayed when the User tried to delete an item from the cart
+
+- "Error" message is displayed when the User tries to view their items in the cart
+
+- "Order not confirmed" message is displayed after User clicks on proceed to "Payment"
+
+- Website keeps on loading due to slow internet connection which User is unaware of the current order status
+ 
+
 
 # 4.Appendices:
 ## Appendix A
