@@ -29,17 +29,17 @@ This section of the SRS will highlight the main purpose of the "Good Home for Pe
 ### i) Customer:
 **Description:** The primary users of this website are the customers who are the pet owners or pet enthusiasts willing to purchase a pet or any pet-related products. 
 **Characteristics:**
--This website is primarily or those  who are owns a pet, wants to purchase a pet or simply are interested about pet care.
--Customers can be from any age group, frequently starting from young adults to senior citizens.
--This website is designed in such a way so that people who are familiar to online shopping can use it easily. However, who are unfamiliar with online shopping can still use it.
+- This website is primarily or those  who are owns a pet, wants to purchase a pet or simply are interested about pet care.
+- Customers can be from any age group, frequently starting from young adults to senior citizens.
+- This website is designed in such a way so that people who are familiar to online shopping can use it easily. However, who are unfamiliar with online shopping can still use it.
 
 ### Secondary User
 ### ii) Admin:
 **Description:** Admin refers to the individual who is the owner of the website and in charge of website maintenance, product management and customer support.
 **Characteristics:** 
--Admin is in control of the entire website. Admin can change any information displayed on the website, updates the product information and also takes care of the maintenance issues.
--Admin must know how to manage the database.
--Admin must be familiar with the website administration
+- Admin is in control of the entire website. Admin can change any information displayed on the website, updates the product information and also takes care of the maintenance issues.
+- Admin must know how to manage the database.
+- Admin must be familiar with the website administration
 
 ### Buyers
 Though we will be having only **Customer** and **Admin** as the only users for this website, other types of people who are indirectly uses the website. They are not primary or secondary user.
@@ -56,38 +56,38 @@ Now lets discuss the needs of the users we are going to primarily focus on-**Cus
 
 **i)Customer Needs:**
 
--Customers would want to purchase their desired pet or pet-related items using this website
+- Customers would want to purchase their desired pet or pet-related items using this website
 
--They would want to search their interested products on this webpage
+- They would want to search their interested products on this webpage
 
--Having the access to creating their own accounts in this website will help them to save their personal information while making any future purchases
+- Having the access to creating their own accounts in this website will help them to save their personal information while making any future purchases
 
--Customers would want to add, remove or view items in their cart anytime
+- Customers would want to add, remove or view items in their cart anytime
 
--They would also like to check the order status of any orders which they had placed earlier
+- They would also like to check the order status of any orders which they had placed earlier
 
--Sometimes Customers would like to add their interested products to the wishlist option so that they can order them in the future
+- Sometimes Customers would like to add their interested products to the wishlist option so that they can order them in the future
 
--Customers would like an easy and smooth payment process for money transactions so that they can rely on the website
+- Customers would like an easy and smooth payment process for money transactions so that they can rely on the website
 
--Customers would like their personal information and payment information to be secure
+- Customers would like their personal information and payment information to be secure
 
--If needed, they would also like to complain from the official website regarding any mishaps they encounter or any problem with the service which wasn't up-to the mark
+- If needed, they would also like to complain from the official website regarding any mishaps they encounter or any problem with the service which wasn't up-to the mark
 
--Those who are unfamiliar to online shopping would like to have an access to a simple "Help" section which would guide them how to use the website smoothly
+- Those who are unfamiliar to online shopping would like to have an access to a simple "Help" section which would guide them how to use the website smoothly
 
 
 **ii) Admin Needs:**
 
--Admin should be able to access any registered Customers' profile
+- Admin should be able to access any registered Customers' profile
 
--Admin can add, delete, edit any existing information displayed on their webpage regarding any of their products
+- Admin can add, delete, edit any existing information displayed on their webpage regarding any of their products
 
--Admin can update any order status of the customers manually
+- Admin can update any order status of the customers manually
 
--Admin can access any complaints lodged by the customers and respond to them
+- Admin can access any complaints lodged by the customers and respond to them
 
--Furthermore, Admin should be in full control of the server maintenance
+- Furthermore, Admin should be in full control of the server maintenance
 
 ## 2.3 Operating Environment
 
@@ -95,7 +95,7 @@ This section will describe the tools, software, frameworks and interfaces we are
 
 **Programming Languages and Framework:**
 
-- We aim to use Python as our programming language for our system and Django as our web framework.
+- We aim to use Python as our programming language for our system and Django as our web framework. Django is primarily used for python's framework.
 
 **Database:**
 
@@ -103,26 +103,28 @@ This section will describe the tools, software, frameworks and interfaces we are
 
 **Cloud Infrastructure:**
 
--GitHub will be used to keep our code and the entire project as backup and can be easily accessed as well
+- GitHub will be used to keep our code and the entire project as backup and can be easily accessed as well
 
 
 **Front end Templates:**
 
--HTML, CSS, JavaScript will be used to design the front end templates to ensure a user-friendly interface.
+- HTML, CSS, JavaScript will be used to design the front end templates to ensure a user-friendly interface.
 
 
 **Back end:**
 
--Django and Python Framework is used for the back end part of the system.
+- Django and Python Framework is used for the back end part of the system.
 
 **Payment Processing:**
 
--local database will be used to verify the confirmation of successful money transactions without the need of any payment gateway.
+- local database will be used to verify the confirmation of successful money transactions without the need of any payment gateway. Payment Gateway refers to technology which handles money transactions. It acts as an intermediate between website and financial institution such as bank.
 
 **Logging in:**
 
--Django’s existing framework will handle login issues 
+- Django’s existing framework will handle login issues 
 
 **Admin Panel:**
 
--Django's existing admin panel will be used modifying it slightly with the help of jazzmin
+- Django's existing admin panel will be used modifying it slightly with the help of jazzmin
+
+
