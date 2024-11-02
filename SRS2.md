@@ -1,4 +1,52 @@
  # Good Home for Pets
+**_Software Engineering_**
+
+**_Course Code: CSE327_**
+
+**_Faculty: MMA1_**
+
+# Prepared By:
+- **Subah Mantaka[2021113642]**
+- **Suhana Islam[2131550642]**
+- **Syeda Nusaiba Sharifeen[2132576642]**
+
+## Contents:
+
+1. Introduction
+
+1.1 Purpose
+
+1.2 Intended Audience
+
+1.3 Intended Use
+
+1.4 Product Scope
+
+1.5 Risk Definitions
+
+2. Overall Description
+
+2.1 User Classes and Characteristics
+
+2.2 User Needs
+
+2.3 Operating Environment
+
+2.4 Constraints
+
+2.5 Assumptions
+
+3. Requirements
+
+3.1 Functional Requirements
+
+3.2 Non Functional Requirements
+
+4. Appendices
+
+A Glossary
+
+# 1. Introduction
 
 ## 1.5 Risk Definitions
 
@@ -20,7 +68,8 @@ A user might face some login issues, password recovery , forgotten password issu
 ### v) Website Being Down:
 At times server might be down due to technical issues which the users might find it frustrating. This causes them inconvenience as they cannot order in that time or even confirm their orders or even check their order status. Especially during money transactions, this might arise as a big problem, the user might be in dilemma whether the money transaction was successful or not. Even for the Admin it might be inconvenient as during that time they are going to face sale loss. Hence, the website needs to be reliable site performance is important to meet the user demand and maintain site accessibility(mitigation).
 
-## 2. Overall Description
+# 2. Overall Description
+
 This section of the SRS will highlight the main purpose of the "Good Home for Pets" ecommerce website along stating its key features. This website aims to offer a user-friendly site for the pet owners who wishes to own a pet or purchase any pet-related products from this site. The following highlights the user classes and their corresponding characteristics. Different possibilities of users are listed below but **lets emphasize on the fact that the only users of this website will be Customer and Admin.**
 
 ## 2.1 User Classes and Characteristics
@@ -127,7 +176,11 @@ This section will describe the tools, software, frameworks and interfaces we are
 
 - Django's existing admin panel will be used modifying it slightly with the help of jazzmin
 
+## 2.4 Constraints
 
+
+# 4.Appendices:
+## Appendix A
 ## Glossary:
 
 Lets define some keywords used in this entire SRS:
