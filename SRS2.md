@@ -212,6 +212,31 @@ ii)**Failure Scenarios:** display message
 
 - Website keeps on loading due to slow internet connection which User is unaware of the current order status
  
+**b)User Story (Managing Wishlist)**
+
+**Goal:** **As a Customer**, **I need** to add items of my interest to my wishlist **so that** I can easily find  and order them in the future whenever needed.
+
+**Confirmation** 
+
+i)**Success Scenarios:** The Customer can add, remove or view their wishlist
+
+- User adds an item to the wishlist and it appears in the wishlist
+
+- User removes an item from their wishlist when it is no longer of their interest
+
+- User can access their wishlist items anytime and view them
+
+- User can add any item from their wishlit to the cart for purchase
+
+
+ii)**Failure Scenarios:** displays a message
+
+- "Item already added to wishlist" message is displayed when the User tried to add an item which has already been added to the wishlist previosuly
+
+- "Item could not be added to wishlsit" message displayed when there is some technical error with server preventing the user to add an item to wishlsit
+
+- "Item not available" message is displayed when User is trying to add or view an item from wishlist which is no longer available
+
 
 
 # 4.Appendices:
