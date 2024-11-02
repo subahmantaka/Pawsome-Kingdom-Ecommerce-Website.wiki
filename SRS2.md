@@ -128,3 +128,22 @@ This section will describe the tools, software, frameworks and interfaces we are
 - Django's existing admin panel will be used modifying it slightly with the help of jazzmin
 
 
+## Glossary:
+
+Lets define some keywords used in this entire SRS:
+
+| Term            | Definition |
+|-----------------|-----------------|
+| Admin           | Individual owning the website and is responsible for managing the backend of the website | 
+| Customer        | One of the users of the website  | 
+| Data Security   | Safety Protocols taken to keep the user's personal information, login information, payment credentials secure |
+| Database        | MySQL will be used to store the data |
+| Django          | High-level Python framework used for backend of the website. Django offers admin panel and login page by default |
+| Frontend templates | Graphical user interface which is built with the help pf HTML,CSS and Javascript |
+| GitHub          | Platform for storing the entire codebase and database of the project |
+| Inventory Management | Process of updating the product availability in the website |
+| Local Database | MySQL |
+| Payment Gateway | An intermediate between the website and Bank while handling money transactions |
+| Mitigation      | Steps taken to reduce the risks |
+| Server          | Computer System used to store website's files and data |
+
