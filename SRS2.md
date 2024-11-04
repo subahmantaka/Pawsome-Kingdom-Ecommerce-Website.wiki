@@ -14,13 +14,25 @@
 
 1. Introduction
 
-1.1 Purpose
+## 1.1 Purpose
+The purpose of this project is to develop a user-friendly website for a pet shop. The website will allow customers to view the products available for pets, including images, prices, and availability. Customers will also be able to manage their orders. Additionally, the website will provide an admin panel for the pet shop's staff to update product information, including prices and availability. 
 
-1.2 Intended Audience
+## 1.2 Intended Audience
+The primary audience for this website includes:
+
+*Customers: Pet owners or individuals looking to buy pet-related products who want a convenient online shopping experience.
+*Admins: Staff members or managers at the pet shop responsible for maintaining accurate product information and tracking inventory.
 
 1.3 Intended Use
+This website is intended to simplify the process of purchasing pet supplies and managing inventory for both customers and administrators. Customers will be able to:
+* View product details such as images, availability, and prices.
+* Track their orders to stay updated on the status of their purchases. Admins will use the site to update product availability and prices as necessary
 
 1.4 Product Scope
+The website aims to create a streamlined and interactive online shopping platform for a pet shop, which includes:
+
+A customer portal for browsing products, viewing detailed information, and tracking orders.
+An admin dashboard for updating item availability and prices. The system will focus on ease of use and efficiency to ensure an accessible experience for both customers and admins.
 
 1.5 Risk Definitions
 
