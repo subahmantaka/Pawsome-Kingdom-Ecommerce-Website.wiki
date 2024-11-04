@@ -1,4 +1,4 @@
-# 06-November-2024 at 20:00 in Discord
+06-November-2024 at 20:00 in Discord
 
 # Information Updates/Reminders
 * Till 5th November, we will be working on preparing the new SRS and writing the user story for the new topic selected for the project
