@@ -98,6 +98,7 @@ This section of the SRS will highlight the main purpose of the "Good Home for Pe
 ### Primary user
 ### i) Customer:
 **Description:** The primary users of this website are the customers who are the pet owners or pet enthusiasts willing to purchase a pet or any pet-related products. 
+
 **Characteristics:**
 - This website is primarily or those  who are owns a pet, wants to purchase a pet or simply are interested about pet care.
 - Customers can be from any age group, frequently starting from young adults to senior citizens.
@@ -106,6 +107,7 @@ This section of the SRS will highlight the main purpose of the "Good Home for Pe
 ### Secondary User
 ### ii) Admin:
 **Description:** Admin refers to the individual who is the owner of the website and in charge of website maintenance, product management and customer support.
+
 **Characteristics:** 
 - Admin is in control of the entire website. Admin can change any information displayed on the website, updates the product information and also takes care of the maintenance issues.
 - Admin must know how to manage the database.
