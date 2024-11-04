@@ -53,8 +53,8 @@ The goal of this project is to create a user-friendly website for a pet shop. Cu
 ## 1.2 Intended Audience
 The primary audience for this website includes:
 
-Customers: Pet owners or individuals looking for pet-related products who want a convenient online shopping experience.
-Admins: Staff members or managers at the pet shop responsible for maintaining accurate product information and tracking inventory.
+* Customers: Pet owners or individuals looking for pet-related products who want a convenient online shopping experience.
+* Admins: Staff members or managers at the pet shop responsible for maintaining accurate product information and tracking inventory.
 
 ## 1.3 Intended Use
 This website is intended to simplify the process of purchasing pet supplies and managing inventory for both customers and administrators. 
@@ -274,6 +274,7 @@ ii)**Failure Scenarios:** display message
 - "Failed to load" message is displayed when User tries to view their profile but the page fails to load.
 
 - Website keeps on loading due to slow internet connection due to which the customer cannot view the details in their profile. 
+
 **d)User Story (View Order)**
 
 **Goal:** **As a** Customer,**I want** to view my order history **so that** I can keep track of my order.  
