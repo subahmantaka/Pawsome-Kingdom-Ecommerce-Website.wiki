@@ -117,10 +117,16 @@ This section of the SRS will highlight the main purpose of the "Good Home for Pe
 Though we will be having only **Customer** and **Admin** as the only users for this website, other types of people who are indirectly uses the website. They are not primary or secondary user.
 
 ### iii) Gift Buyers:
+
+**Description and Characteristics:**
 People who are willing to purchase a pet as a gift for other.
 ### iv) Pet Caregivers: 
+
+**Description and Characteristics:**
 People who are responsible for taking care of someone else's pet and are willing to buy pet-related products.
 ### v)Rescue Organizations:
+
+**Description and Characteristics:**
 People who are purchasing pet products to take care of the pets in their shelter.
 
 ## 2.2 User Needs
