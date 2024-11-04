@@ -48,18 +48,20 @@ A Glossary
 
 # 1. Introduction
 ## 1.1 Purpose
-The purpose of this project is to develop a user-friendly website for a pet shop. The website will allow customers to view the products available for pets, including images, prices, and availability. Customers will also be able to manage their orders. Additionally, the website will provide an admin panel for the pet shop's staff to update product information, including prices and availability. 
+The goal of this project is to create a user-friendly website for a pet shop. Customers can view various pet products on the website, along with other details like availability, costs and pictures of the pets and other accessories. The website will allow the shop staff to access an admin panel where they can change product details. 
 
 ## 1.2 Intended Audience
 The primary audience for this website includes:
 
-Customers: Pet owners or individuals looking to buy pet-related products who want a convenient online shopping experience.
+Customers: Pet owners or individuals looking for pet-related products who want a convenient online shopping experience.
 Admins: Staff members or managers at the pet shop responsible for maintaining accurate product information and tracking inventory.
 
 ## 1.3 Intended Use
-This website is intended to simplify the process of purchasing pet supplies and managing inventory for both customers and administrators. Customers will be able to:
-* View product details such as images, availability, and prices.
-* Track their orders to stay updated on the status of their purchases. Admins will use the site to update product availability and prices as necessary
+This website is intended to simplify the process of purchasing pet supplies and managing inventory for both customers and administrators. 
+*Customers will be able to:
+** View product details such as images, availability, and prices.
+**Track their orders to stay updated on the status of their purchases. 
+*Admins will use the site to update product availability and prices as they find necessary and fit. 
 
 ## 1.4 Product Scope
 The website aims to create a streamlined and interactive online shopping platform for a pet shop, which includes:
@@ -256,7 +258,59 @@ ii)**Failure Scenarios:** displays a message
 
 - "Item not available" message is displayed when User is trying to add or view an item from wishlist which is no longer available
 
+**c)User Story (View Profile)**
 
+**Goal:** **As a** Customer,**I want** to view my profile information **so that** I can confirm that my personal details, such as contact information and address, are correct. 
+
+**Confirmation:**
+
+i) **Success Scenarios:** Customer navigates to their profile page. 
+- The User can see their details such as their name, email, shipping address. 
+
+- The User can edit their details if they see anything is incorrect. 
+
+ii)**Failure Scenarios:** display message
+
+- "Failed to load" message is displayed when User tries to view their profile but the page fails to load.
+
+- Website keeps on loading due to slow internet connection due to which the customer cannot view the details in their profile. 
+**d)User Story (View Order)**
+
+**Goal:** **As a** Customer,**I want** to view my order history **so that** I can keep track of my order.  
+
+**Confirmation:**
+
+i) **Success Scenarios:** Customer navigates to their View Order page. 
+- The User can see the order status and know when to expect delivery. 
+
+- The User can view their order history. 
+
+
+ii)**Failure Scenarios:** display message
+
+- "Failed to load" message is displayed when User tries to view their order status. 
+
+- Website keeps on loading due to slow internet connection due to which the customer cannot view the details of their order. 
+
+
+**c)User Story (Payment)**
+
+**Goal:** **As a** Customer,**I want** to pay for my purchase securely **so that** I can complete my purchase with confidence. 
+
+**Confirmation:**
+
+i) **Success Scenarios:** Customer navigates to their payment page. 
+- The User can proceed to enter their payment details. 
+
+- The User enters the correct information and a "Payment Successful" message is displayed.
+
+ii)**Failure Scenarios:** display message
+
+- "Failed to load" message is displayed when User tries to process their payment but the page fails to load.
+
+- The User enters incorrect payment information and a "Payment Unsuccessful" message is displayed. 
+
+- Website keeps on loading due to slow internet connection due to which the customer cannot view the details in their profile. 
 
 # 4.Appendices:
 ## Appendix A
@@ -278,4 +332,5 @@ Lets define some keywords used in this entire SRS:
 | Payment Gateway | An intermediate between the website and Bank while handling money transactions |
 | Mitigation      | Steps taken to reduce the risks |
 | Server          | Computer System used to store website's files and data |
+
 
