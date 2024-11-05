@@ -302,7 +302,7 @@ ii)**Failure Scenarios:** display message
 - Website keeps on loading due to slow internet connection due to which the customer cannot view the details of their order. 
 
 
-**c)User Story (Payment)**
+**e)User Story (Payment)**
 
 **Goal:** **As a** Customer,**I want** to pay for my purchase securely **so that** I can complete my purchase with confidence. 
 
