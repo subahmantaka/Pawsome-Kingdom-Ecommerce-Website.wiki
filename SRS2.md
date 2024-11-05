@@ -321,6 +321,59 @@ ii)**Failure Scenarios:** display message
 
 - Website keeps on loading due to slow internet connection due to which the customer cannot view the details in their profile. 
 
+**f)View Product**
+
+**Goal:** As a customer, I need to view products to know the kinds of commodities this website offers.
+
+**Confirmation:**
+
+* The products will be displayed in multiple categories.
+* By clicking any category, the customer will be able to view products that falls under that category.
+* Product title, availability and rating will be displayed under each product’s picture.
+* Customers can see the product price, along with any applicable discounts or promotions.
+* By clicking any product picture, the customer will be able to view detailed description including features, specifications, materials, dimensions, colours and sizes of the product. 
+* Moreover, the customer gets the option to directly add the product to the cart or to the wish list from view product page.
+* High-quality images of the products will be displayed and the customer can zoom in and move the pictures to get a good view of the item.
+
+
+**g)Search Product**
+
+**Goal:** As a customer, I want to search products on the website so that I can quickly find items that meet my needs.
+
+**Confirmation:**
+
+* A search bar is prominently available at the top of every page of the website, so customers can access it at any time.
+* As customers begin typing, suggestions appear based on popular or relevant products, categories, or recent searches.
+* Based on the entered keywords, related items are displayed.
+* If no results match the search, customers see a message “No products found”
+
+##  3.2 Non-Functional Requirements
+Non-functional requirements are not directly related to functional behaviour and user interactions of the system. But it is as significant as functional requirements to shape the system’s architecture.
+
+**Performance Requirements:**
+* Pages should load within 2-3 seconds, including images and media to improve user retention.
+* System responses for user actions (e.g., adding to cart, searching) should occur within 1 second for smooth interaction.
+* The system must support high volumes of traffic (e.g., 5,000 concurrent users during peak times) without degradation in performance.
+* The website must be scalable to handle sudden increases in traffic, such as during seasonal sales or promotions.
+* Queries should execute within milliseconds to avoid slow response times on product search, checkout, or inventory updates.
+
+**Safety Requirements:**
+* Daily backups should be maintained to safeguard user data, product inventory, and transaction records.
+* A comprehensive disaster recovery plan should be in place to restore the website to full operation within 2 hours of a major failure.
+* The website should have robust error-handling mechanisms in place to capture and log errors without exposing sensitive information to the user.
+ 
+**Security Requirements:**
+* The privacy of the user’s identity, personal information and payment details will be ensured so that they feel free to share information with the system.
+* The website must comply with security standards for payment processing and data privacy.
+* Sessions should be securely managed, with a timeout period set (e.g., 30 minutes of inactivity) to prevent unauthorized access.
+* User sessions should be invalidated upon logout to prevent session hijacking.
+
+**Quality Requirements:**
+* The system shall be compatible with a variety of devices and platforms, including iOS, Android, Windows, and Linux, with consistent performance and design across all platforms.
+* The system shall provide a 24/7 helpline to handle the issues of the users. 
+* The website should provide an intuitive user interface, enabling users to easily navigate, search for products, and complete transactions.
+* Product information, inventory levels, and pricing should be accurate and synchronized across the system.
+
 # 4.Appendices:
 ## Appendix A
 ## Glossary:
