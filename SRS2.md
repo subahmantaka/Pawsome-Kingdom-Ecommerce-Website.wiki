@@ -207,6 +207,76 @@ This section will describe the tools, software, frameworks and interfaces we are
 
 ## 2.4 Constraints
 
+**1) Technical Constraints**
+
+**Hosting and Storage:** Limited server resources or data storage capacity may impact performance, particularly during peak usage times.
+
+**Browser Compatibility:** The shop may need to be optimized only for modern browsers, possibly limiting compatibility with outdated or less commonly used browsers.
+
+**API Limitations:** Integrations with third-party services (like payment gateways, shipping providers, or inventory management tools) depend on the API limitations of those services, including rate limits and feature availability.
+
+**2) Performance Constraints**
+
+**Response Time:** The site must ensure a specific load time for optimal user experience, ideally below 2-3 seconds per page load, which can be challenging with complex pages or during high traffic.
+
+**Concurrent Users:** The system might be constrained by the maximum number of concurrent users it can support, especially during peak shopping times.
+
+**Throughput:** Constraints on server resources may limit transaction processing speed, affecting checkout times and overall user experience.
+
+**3) Security and Compliance Constraints**
+
+**Compliance Requirements:** The e-commerce shop must comply with various regulations, such as GDPR (General Data Protection Regulation) for handling user data or PCI-DSS (Payment Card Industry Data Security Standard) for processing payments, which may restrict design and data handling practices.
+
+**Data Protection:** Sensitive data such as user credentials and payment information must be encrypted and stored securely, limiting certain storage and processing options.
+
+**Security Protocols:** The shop must use secure protocols (e.g., HTTPS) to protect data in transit, and implement strong authentication mechanisms, which may limit the options for single sign-on or third-party login.
+
+**4) Time Constraints:**
+
+**Project Deadline:** We need to complete this project within 10 weeks. To fulfil this, we need to meet multiple deadlines every week and stay connected through Trello and Discord.
+
+**Maintenance Windows:** Limited time for maintenance or updates may require careful scheduling to avoid downtime during peak shopping hours.
+
+## 2.4 Assumptions
+
+There are several key assumptions that can be detected for this system:
+
+**User Assumptions:**
+* The customers can read English and is familiar with basic domain terminology.
+* Users will have internet access to browse and make purchases on the site.
+* Users are expected to have a basic understanding of how to navigate a website or mobile app.
+
+**Business Operations Assumptions:**
+* Inventory and stock information in the database will be updated at regular intervals.
+* A payment gateway provider will handle all financial transactions securely and reliably.
+* Shipping and delivery logistics are either managed by an in-house team, and delivery timelines are accurate.
+
+**Technical Infrastructure Assumptions:**
+* We can afford a large database where we can store all the anticipated volume of products, transactions, and user data.
+* Regular backups and recovery solutions are available to prevent data loss.
+* The hosting environment will be reliable to handle increases in user traffic.
+* We have adequate knowledge about this domain and enough skill set on Python to develop this e-commerce website.
+
+**User Authentication and Security Assumptions:**
+* Users are responsible for maintaining their account credentials (username, password etc.) securely.
+* Compliance with industry standards for handling payment information, is assumed.
+* The system will use secured authentication mechanisms to protect user data.
+
+**Legal and Compliance Assumptions:**
+* All data privacy regulations are met, and the shop will have a privacy policy and terms of service.
+* Customers will follow terms of service and that the business will operate legally within its jurisdiction.
+
+**Performance Assumptions:**
+* The e-commerce shop will meet performance benchmarks, such as acceptable page load times and responsiveness under peak loads.
+* System resources (e.g., database capacity) will be available to handle traffic surges, especially during sales or holidays.
+
+**Maintenance and Support Assumptions:**
+* Regular system maintenance will be conducted to fix bugs, update features, and improve security.
+* Support staff are available to address technical issues and customer inquiries.
+
+In order to shape this system’s architecture, these assumptions should be validated over time to ensure they hold true.
+
+
 ##  3.1 Functional Requirements
 
 **a)User Story (Managing Cart Items)**
