@@ -237,7 +237,7 @@ This section will describe the tools, software, frameworks and interfaces we are
 
 **Maintenance Windows:** Limited time for maintenance or updates may require careful scheduling to avoid downtime during peak shopping hours.
 
-## 2.4 Assumptions
+## 2.5 Assumptions
 
 There are several key assumptions that can be detected for this system:
 
