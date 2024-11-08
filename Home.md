@@ -1,1 +1,1 @@
-Welcome to the SafePath-Enhancing-Road-Safety-through-Machine-Learning wiki!
+Welcome to the Pawsome-Kingdom-Learning wiki!
